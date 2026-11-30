@@ -20,6 +20,7 @@
      height: 100vh;
  }
  
+
  .title{
      margin: 4rem;
      gap: 1rem;
@@ -58,16 +59,16 @@
      border-radius: 0.8rem;
      font-size: 1.2rem;
      transform: scale(1);
-     transition: background-color 0.25s ease, transform 0.25s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
      
  }
  a:hover{
      
+     transform: translateY(-2px);
      cursor: pointer;
      background-color: #1f456e;
      color: white;
-     border: 3px solid orange;
-     transform: scale(1.05);
+     box-shadow: 0 8px 20px #1f456e;
  }
  
  
@@ -80,4 +81,42 @@
      gap: 2rem;
      
  }
+ 
+ 
+  a.btnVoltar {
+    /* Remove os estilos herdados da tag 'a' */
+    border: none;
+    padding: 0;
+    width: auto;
+    height: auto;
+    background: transparent;
+    box-shadow: none;
 
+    /* Posiciona no canto superior direito */
+    position: fixed; /* Use 'absolute' se quiser que ele role junto com a página */
+    top: 24px;
+    left: 24px;
+
+    /* Ajustes visuais do ícone */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #163a5f;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+  
+span.material-symbols-outlined {
+    font-size: 50px;
+  }
+
+a.btnVoltar:hover {
+  background: transparent;
+  border: none;
+  opacity: 0.7;
+  transform: scale(1.1);
+}
+
+ 
+ 
