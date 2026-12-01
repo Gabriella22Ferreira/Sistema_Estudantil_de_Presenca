@@ -1,51 +1,91 @@
+
 /*  
-    Created on : 28 de nov. de 2026, 00:11:28
+    Created on : 30 de nov. de 2026, 18:11:20
     autor: Gabriella
  */
- 
- 
- *{
-     padding: 0;
-     margin: 0;
-     box-sizing: border-box;
- }
 
- 
  body{
-     display: flex;
-     flex-direction: column;
-     align-items: center;
-     justify-content: center;
-     gap: 1rem;
-     height: 100vh;
+     height: auto;
+ }
+ 
+ h2{
+     margin-top: 5rem;
  }
  
  form{
+     margin: 3rem 0rem;
      display: flex;
      flex-direction: column;
      justify-content: center;
      align-items: center;
-     border: 2px solid #1f456e;
-     border-radius: 0.8rem;
-     width: 45%;
-     height: 90%;
-     gap: 0.5rem;
-     padding: 2rem;
+     width: 50%;
+     gap: 1.5rem;
+     padding: 5rem 0rem;     
      
  }
  
 .campo {
   display: flex;
-  align-items: center; 
+  width: 100%;
+  align-items: center;
+  justify-content: left;
   margin-bottom: 1rem; 
-  gap: 1rem; 
+  gap: 1.8rem; 
+  padding-left: 15%;
 }
+
+label{
+     color: #1f456e;
+     font-family: "Montserrat", sans-serif;
+     text-transform: uppercase;
+     font-weight: 600;
+     font-size: 1.5rem;
+}
+
+input{
+    text-align: center;
+    color: #1f456e;
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+    border: 1px solid #1f456e;
+    border-radius: 0.2rem;
+    padding: 0.4rem 2rem;
+    cursor: text;
+}
+
+select {
+  text-align: center;
+  background-color: #ffffff;
+  color: #16324f;
+  font-weight: 500;
+  font-family: "Montserrat", sans-serif;
+  border: 1.5px solid #16324f;
+  border-radius: 0.2rem;
+  padding: 0.2rem 0.7rem;
+  width: 12rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+select:hover {
+  border-color: #1e4670;
+  background-color: rgba(22, 50, 79, 0.05);
+  box-shadow: 0 0 0 3px rgba(22, 50, 79, 0.14);
+}
+
+select:focus {
+  outline: none;
+  border-color: #16324f;
+  box-shadow: 0 0 0 3px rgba(22, 50, 79, 0.22);
+}
+
  
 .btns{
     width: 100%;
     display: flex;
     justify-content: center;
-    gap: 1rem;
+    gap: 1.5rem;
+    margin-top: 3rem;
 }
  .btns input{
      
@@ -56,13 +96,13 @@
      border: 3px solid #1f456e;
      font-weight: 700;
      border-radius: 0.8rem;
-     font-size: 1rem;
+     font-size: 1.1rem;
      transform: scale(1);
-     transition: background-color 0.25s ease, transform 0.25s ease;
+     transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
      
  }
  .btns input[value=Cadastrar]{
-     padding: 0.7rem 4rem;
+     padding: 0.8rem 5rem;
      
  }
  .btns input[value=Cadastrar]:hover{
@@ -70,12 +110,14 @@
      cursor: pointer;
      background-color: green;
      color: white;
-     border: 3px solid white;
-     transform: scale(1.05);
+     border: 3px solid green;
+     transform: translateY(-2px);
+     box-shadow: 0 8px 20px green;
  }
  
   .btns input[value=Limpar]{
-     padding: 0.7rem 3rem;
+     padding: 0.8rem 4rem;
+     
  }
  .btns input[value=Limpar]:hover{
      
@@ -83,7 +125,8 @@
      background-color: #1f456e ;
      color: white;
      border: 3px solid #1f456e;
-     transform: scale(1.05);
+     transform: translateY(-2px);
+     box-shadow: 0 8px 20px #1f456e;
  }
  
 

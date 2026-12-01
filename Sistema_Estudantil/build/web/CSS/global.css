@@ -120,3 +120,30 @@ a.btnVoltar:hover {
 
  
  
+
+
+/*BARRA DE ROLAGEM SCROLL*/
+
+
+/* Largura da barra de rolagem */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Fundo / trilho da barra */
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Parte que desliza (forma arredondada e cor discreta) */
+::-webkit-scrollbar-thumb {
+  background-color: #1f456e;
+  border-radius: 500px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+/* Ao passar o mouse sobre a barra */
+::-webkit-scrollbar-thumb:hover {
+  background-color: #1f456e;
+}

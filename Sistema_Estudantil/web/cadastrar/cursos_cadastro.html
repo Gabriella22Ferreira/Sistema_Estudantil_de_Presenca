@@ -9,7 +9,7 @@
         <title>Cadastro de Cursos</title>
         <meta charset="UTF-8">
         
-        <link href="CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../CSS/global.css" rel="stylesheet" type="text/css"/>
         <link href="../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,64 +25,74 @@
          <a href="javascript:history.back()" class="btnVoltar"><span class="material-symbols-outlined"> arrow_circle_left </span></a>
 
         
-        <div>Cadastro de Cursos</div>
+        <h2>Cadastro de Cursos</h2>
         
 <!--        INICIO FORMULARIO-->
         <form method="post" action="cursos_cadastro.jsp">
 
-            <label>Nome do Curso*</label>
-            <input type="text" name="nome" required maxlength="100">
-            <br>
-            
-            <label>Carga horária total*</label>
-            <input type="number" name="carga_horaria" required>
-            <br>
-            
-            <label>Data de início das aulas*</label>
-            <input type="date" name="data_inicio" required>
-            <br>
-            
-            <label>Data de término das aulas*</label>
-            <input type="date" name="data_termino" required>
-            <br>
-            
-            <label>Nível de formação*</label>
-            <select name="nivel_curso">
-                <option value="Profissionalizante">Profissionalizante</option>
-                <option value="Técnico">Técnico</option>
-            </select>
-            <br>
+            <div class="campo">
+                <label>Nome do Curso: *</label>
+                <input type="text" name="nome" required maxlength="100">
+            </div>
 
-            <label>Descrição e mais detalhes (opcional)</label>
-            <textarea  name="descricao" rows="5" cols="10" ></textarea>
-            <br>
-
-            <label>Status*</label>
-            <select name="status">
-                <option value="ativo">ativo</option>
-                <option value="inativo">inativo</option>
-            </select>
-            <br>
+            <div class="campo">
+                <label>Carga horária tota: *</label>
+                <input type="number" name="carga_horaria" required>
+           </div>
             
-            <label>Valor da mensalidade (R$)*</label>
-            <input type="number" name="valor_mensalidade"> 
-            <br>
+            <div class="campo">
+                <label>Data de início das aulas: *</label>
+                <input type="date" name="data_inicio" required>
+            </div>
             
-            <label>Área de conhecimento*</label>
-            <select name="area_conhecimento">
-                <option value="Costura">Costura</option>
-                <option value="Informática">Informática</option>
-                <option value="Nutrição">Nutrição</option>
-                <option value="Desenho">Desenho</option>
-                <option value="Idiomas">Idiomas</option>
-                <option value="Mecânica">Mecânica</option>
-                <option value="Contabilidade">Contabilidade</option>
-            </select>
-            <br>
+            <div class="campo">
+                <label>Data de término das aulas: *</label>
+                <input type="date" name="data_termino" required>
+            </div>
+            
+            <div class="campo">
+                <label>Nível de formação: *</label>
+                <select name="nivel_curso">
+                    <option value="Profissionalizante">Profissionalizante</option>
+                    <option value="Técnico">Técnico</option>
+                </select>
+            </div>
 
-            <p> <input type="submit" value="Cadastrar">
+            <div class="campo">
+            <label>Descrição: (opcional)</label>
+            <textarea  name="descricao" placeholder="Mais detalhes se quiser..." rows="4" cols="30" ></textarea>
+            </div>
+
+            <div class="campo">
+                <label>Status: *</label>
+                <select name="status">
+                    <option value="ativo">Ativo</option>
+                    <option value="inativo">Inativo</option>
+                </select>
+            </div>
+            
+            <div class="campo">
+                <label>Valor Mensalidade: *</label>
+                <input type="number" placeholder="(R$) 00,00" name="valor_mensalidade"> 
+            </div>
+            
+            <div class="campo">
+                <label>Área de conhecimento: *</label>
+                <select name="area_conhecimento">
+                    <option value="Costura">Costura</option>
+                    <option value="Informática">Informática</option>
+                    <option value="Nutrição">Nutrição</option>
+                    <option value="Desenho">Desenho</option>
+                    <option value="Idiomas">Idiomas</option>
+                    <option value="Mecânica">Mecânica</option>
+                    <option value="Contabilidade">Contabilidade</option>
+                </select>
+           </div>
+
+            <div class="btns">
+                <input type="submit" value="Cadastrar">
                 <input type="reset" value="Limpar">
-            </p>
+            </div>
         </form>
 <!--        FIM FORMULARIO-->
         
