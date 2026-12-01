@@ -1,26 +1,46 @@
 <!DOCTYPE html>
 <!--
-Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
-Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+
 -->
 <html>
     <head>
         <title>Escola</title>
         <meta charset="UTF-8">
+        
+        <link href="../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
+        <link href="../CSS/estiloAlterar.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_circle_left" />
+
+        
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
     <body>
         
+        
+        <a href="javascript:history.back()" class="btnVoltar"><span class="material-symbols-outlined"> arrow_circle_left </span></a>
+
+        
+        <div class="title">
+        
 <!--        INICIO formulario de consulta-->
-        <h2>Consulta por ID para editar curso</h2>
+            <h2>Consulta por ID</h2>
+            <p>Edição de dados do Curso!</p>
+        </div>
+        
         <form method="post" action="cursos_alterar_por_id.jsp">
-            <label>ID</label>
+            <label>Digite o ID:</label>
              <input type="number" name="id">
-             <br>
+             
                                    
-            <p> <input type="submit" value="Consultar">
+            <div class="btns">
+                <input type="submit" value="Consultar">
                 <input type="reset" value="Limpar">
-            </p>
+            </div>
+             
         </form>
 <!--        FIM formulario de consulta-->
     </body>

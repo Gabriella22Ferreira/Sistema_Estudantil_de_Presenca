@@ -1,0 +1,27 @@
+
+/* 
+    Created on : 1 de dez. de 2026, 17:48:36
+    Author     : ferre
+*/
+
+
+form{
+    padding: 2.5rem 0rem;
+}
+
+
+ .btns input[value=Consultar]{
+     padding: 0.8rem 5rem;
+     
+ }
+ .btns input[value=Consultar]:hover{
+     
+     cursor: pointer;
+     background-color: green;
+     color: white;
+     border: 3px solid green;
+     transform: translateY(-2px);
+     box-shadow: 0 8px 20px green;
+ }
+ 
+ 
