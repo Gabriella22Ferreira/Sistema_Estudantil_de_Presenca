@@ -298,4 +298,39 @@ public class AlunoDAO {
             }
         }
     }
+    
+    public boolean excluir_aluno(int p_id) throws ClassNotFoundException {
+
+            Connection conexao = null;//definindo a conexão como nula
+
+            try {
+                conexao = ConectaBanco.conectar();// abrindo a conexão
+                String sql = "DELETE FROM aluno WHERE id_aluno = ?";  // definindo a string DELETE pelo id
+
+                // Prepara o comando SQL para execução no banco
+                PreparedStatement pstm = conexao.prepareStatement(sql);
+                pstm.setInt(1, p_id);
+                int result = pstm.executeUpdate();//execução do comando sql
+                pstm.close();
+
+                if (result == 1) { // verificação se obteve resultado
+                    return true;
+                } else {
+                    return false;
+                }
+            } catch (SQLException ex) { //tratamento de erros através do catch
+                System.out.println("Erro - SQL: " + ex);
+
+                return false;
+            } finally { //bloco finally ocorrendo de forma independente do retorno try, para garantir que  a conexao feche
+
+                try {
+                    if (conexao != null) {
+                        conexao.close();
+                    }
+                } catch (SQLException ex) {
+                    System.out.println("Erro ao fechar conexão: " + ex.getMessage());
+                }
+            }
+        }
 }
