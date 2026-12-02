@@ -1,0 +1,13 @@
+
+/* 
+    Created on : 1 de dez. de 2026, 20:33:00
+    Author     : Gabriella
+*/
+
+
+.title{
+    margin-top: 5rem;
+}
+.container{
+    flex-wrap: wrap;
+}
