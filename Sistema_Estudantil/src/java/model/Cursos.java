@@ -19,7 +19,6 @@ public class Cursos {
     private String descricao;
     private String status;
     private float valor_mensalidade;
-    private Date data_cadastro;
     private String area_conhecimento;
     
     // Métodos Construtores
@@ -28,7 +27,6 @@ public class Cursos {
           String c_descricao,
           String c_status,
           Float c_valor_mensalidade,
-//          Date c_data_cadastro,
           String c_area_conhecimento
     ){
         this.id = c_id;
@@ -85,9 +83,7 @@ public class Cursos {
         return valor_mensalidade;
     }
 
-    public Date getData_cadastro() {
-        return data_cadastro;
-    }
+
 
     public String getArea_conhecimento() {
         return area_conhecimento;
@@ -132,9 +128,7 @@ public class Cursos {
         this.valor_mensalidade = valor_mensalidade;
     }
 
-    public void setData_cadastro(Date data_cadastro) {
-        this.data_cadastro = data_cadastro;
-    }
+
 
     public void setArea_conhecimento(String area_conhecimento) {
         this.area_conhecimento = area_conhecimento;
