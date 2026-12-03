@@ -69,36 +69,10 @@ public class CursosDAO {
                     p_cursos.setId(rs.getInt(1));
                 }
 
-                rs.close(); //fecha conexão
-
-                // Recupera a data de cadastro gerada pelo banco ( (CURRENT_DATE) )
-                String sqlData = "SELECT data_cadastro FROM cursos WHERE id = ?";
-
-                //preparando a consulta sql para consulta do cadastro
-                PreparedStatement pstmData = conexao.prepareStatement(sqlData);
-
-                //defnicao do id, para a consulta
-                pstmData.setInt(1, p_cursos.getId());
-
-                // Executa a consulta e armazena
-                ResultSet rsData = pstmData.executeQuery();
-
-                //verifica se houve registro
-                if (rsData.next()) {
-
-                    p_cursos.setData_cadastro(
-                            rsData.getDate("data_cadastro")
-                    ); // recupera a data cadastrada no banco e atribui no objeto curso
-                }
-
-                //fechando as conexoes
-                rsData.close();
-                pstmData.close();
+                rs.close();
                 pstm.close();
-
                 return true;
             }
-
             pstm.close();
             return false;
 
