@@ -46,6 +46,7 @@
                     out.println("<br> <b>Data Termino........:</b> " + lista_cursos.get(i).getData_termino());
                     out.println("<br> <b>Descrição........:</b> " + lista_cursos.get(i).getDescricao());
                     out.println("<br> <b>Status........:</b> " + lista_cursos.get(i).getStatus());
+                    out.println("<br> <b>Nivel de Formação........:</b> " + lista_cursos.get(i).getNivel_curso());
                     out.println("<br> <b>Valor Mensalidade........:</b> " + lista_cursos.get(i).getValor_mensalidade());
                     out.println("<br> <b>Area de conhecimento........:</b> " + lista_cursos.get(i).getArea_conhecimento());
                      

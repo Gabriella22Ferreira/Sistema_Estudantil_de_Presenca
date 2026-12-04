@@ -19,12 +19,12 @@
             request.setCharacterEncoding("UTF-8"); //Encoding "UTF-8"
 
             // armazenando o nome consultado e resgatado pelo form
-            String nome = request.getParameter("curso_nome");
+            String nome = request.getParameter("professor_nome");
 
             //instancia da classe DAO
             ProfessorDAO profDAO = new ProfessorDAO();
 
-            // Instancia de um obj curso e a chamada do metodo consultar pelo nome
+            // Instancia de um obj  e a chamada do metodo consultar pelo nome
             Professor prof = profDAO.consultarNome(nome);
 
             if (prof.getId() == 0) { // verificando se houve alguma linha de resultado

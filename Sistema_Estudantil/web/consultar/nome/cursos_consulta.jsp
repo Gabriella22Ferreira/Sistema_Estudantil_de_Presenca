@@ -41,7 +41,6 @@
                 out.println("<br> <b>Descrição...:</b> " + curso.getDescricao());
                 out.println("<br> <b>Status...:</b> " + curso.getStatus());
                 out.println("<br> <b>Valor da Mensalidade R$...:</b> " + curso.getValor_mensalidade());
-                out.println("<br> <b>Data de cadastro...:</b> " + curso.getData_cadastro());
                 out.println("<br> <b>Área de Conhecimento...:</b> " + curso.getArea_conhecimento());
 
             }

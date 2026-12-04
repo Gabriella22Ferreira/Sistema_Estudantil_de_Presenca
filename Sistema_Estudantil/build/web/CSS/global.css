@@ -59,7 +59,7 @@
      border-radius: 0.8rem;
      font-size: 1.2rem;
      transform: scale(1);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+     transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
      
  }
  a:hover{
@@ -78,8 +78,17 @@
      align-items: center;
      width: 80%;
      flex-wrap: wrap;
-     gap: 2rem;
+     gap: 1.5rem;
      
+ }
+ 
+ .container_inicial{
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     width: 100%;
+     gap: 2rem;
  }
  
  
