@@ -11,3 +11,24 @@
 .container{
     flex-wrap: wrap;
 }
+
+
+.resultado_professor{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap:0.8rem;
+    margin-bottom: 3rem;
+}
+p{
+    font-weight: 500;
+    font-size: 1.3rem;
+    color: black;   
+}
+
+strong {
+    color: #1f456e;
+    text-transform: uppercase;
+}

@@ -9,11 +9,26 @@
 <!DOCTYPE html>
 <html>
     <head>
+        
+        <link href="../../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalConsulta.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_circle_left" />
+
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Escola</title>
+        <title>Consulta Aluno</title>
     </head>
     <body>
-        <h2>Resultado da Consulta</h2>
+        
+        <a href="javascript:history.back()" class="btnVoltar"><span class="material-symbols-outlined"> arrow_circle_left </span></a>
+
+        
+        <div class="title">
+            <h2>Resultado da Consulta Aluno</h2>
+        
         <%
             request.setCharacterEncoding("UTF-8"); //Encoding "UTF-8"
 
@@ -27,21 +42,26 @@
             Aluno aluno = alunoDAO.consultarNome(nome_aluno);
 
             if (aluno == null) { // verificando se houve alguma linha de resultado
-                out.println("<br> <b>Aluno não encontrado!</b> ");
+                out.println("<p>Aluno Não encontrado!</p></div> ");
             } else {
-                out.println("<br>Aluno Localizado!");
+                out.println("<p>Aluno Localizado!</p></div> ");
+                
                 // Saída , caso tenha resultado
-                out.println("<br><br> <b>Id.....:</b> " + aluno.getId_aluno());
-                out.println("<br> <b>Nome...:</b> " + aluno.getNome_aluno());
-                out.println("<br> <b>CPF...:</b> " + aluno.getCpf_aluno());
-                out.println("<br> <b>E-mail...:</b> " + aluno.getEmail_aluno());
-                out.println("<br> <b>Telefone...:</b> " + aluno.getTelefone_aluno());
-                out.println("<br> <b>Sexo...:</b> " + aluno.getSexo_aluno());
-                out.println("<br> <b>Data de Cadastro...:</b> " + aluno.getData_cadastro_aluno());
-                out.println("<br> <b>Data de Nascimento...:</b> " + aluno.getData_nascimento_aluno());
-                out.println("<br> <b>Endereço...:</b> " + aluno.getEndereco_aluno());
-                out.println("<br> <b>Número da Matrícula...:</b> " + aluno.getNum_matricula());
-                out.println("<br> <b>Status...:</b> " + aluno.isStatus());
+                
+                out.println("<div class=\"resultado_aluno\">"
+               + "<p><strong>Id:</strong> " + aluno.getId_aluno() + "</p>"
+               + "<p><strong>Nome:</strong> " + aluno.getNome_aluno() + "</p>"
+               + "<p><strong>CPF:</strong> " + aluno.getCpf_aluno() + "</p>"
+               + "<p><strong>E-mail:</strong> " + aluno.getEmail_aluno() + "</p>"
+               + "<p><strong>Telefone:</strong> " + aluno.getTelefone_aluno() + "</p>"
+               + "<p><strong>Sexo:</strong> " + aluno.getSexo_aluno() + "</p>"
+               + "<p><strong>Data de Cadastro:</strong> " + aluno.getData_cadastro_aluno() + "</p>"
+               + "<p><strong>Data de Nascimento:</strong> " + aluno.getData_nascimento_aluno() + "</p>"
+               + "<p><strong>Endereço:</strong> " + aluno.getEndereco_aluno() + "</p>"
+               + "<p><strong>Número da Matrícula:</strong> " + aluno.getNum_matricula() + "</p>"
+               + "<p><strong>Status:</strong> " + aluno.isStatus() + "</p>"
+               + "</div>");
+               
 
             }
         %>
