@@ -85,7 +85,7 @@
                 <td><%=lista_alunos.get(i).getData_nascimento_aluno()%></td>
                 <td><%=lista_alunos.get(i).getEndereco_aluno()%></td>
                 <td><%=lista_alunos.get(i).getNum_matricula()%></td>
-                <td><%=lista_alunos.get(i).isStatus()%></td>
+                <td><%=lista_alunos.get(i).isStatus() ? "Ativo" : "Inativo"%></td>
             </tr>                                                   
             <%
                         nreg++;
