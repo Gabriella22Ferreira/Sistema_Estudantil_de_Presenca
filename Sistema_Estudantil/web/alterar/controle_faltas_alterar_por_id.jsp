@@ -15,11 +15,27 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Escola</title>
+        
+        <link href="../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
+        <link href="../CSS/estiloAlterarEExcluir.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_circle_left" />
+
+       
+        <title>Alterar Falta</title>
     </head>
     <body>
+        
+        <a href="javascript:history.back()" class="btnVoltar"><span class="material-symbols-outlined"> arrow_circle_left </span></a>
 
-        <h2>Alteração de Falta</h2>
+        
+        <div class="title">
+        
+        <h2>Formulário de Alteração de Falta</h2>
+
 
         <%
             request.setCharacterEncoding("UTF-8");
@@ -34,11 +50,11 @@
 
             if (falta == null) {
 
-                out.println("<br><b>Falta não cadastrada!</b>");
+                out.println("<p>Falta não cadastrada!</p></div>");
 
             } else {
 
-                out.println("<br>Falta encontrada!");
+                out.println("<p>Falta encontrada!</p></div>");
 
         %>
 
@@ -46,13 +62,13 @@
 
         <form method="post" action="controle_faltas_alteracao.jsp">
 
-            <p>
-                ID da Falta
-                <input type="number" name="id_falta"
-                       value="<%=falta.getId_falta()%>" readonly="true">
-            </p>
-
-            <label>Aluno*</label>
+            <div class="campo">
+                <label>ID da Falta: </label> 
+                <input type="number" name="id_falta" value="<%=falta.getId_falta()%>" readonly="true">
+             </div>
+            
+           <div class="campo">
+            <label>Aluno: </label>
             <select name="id_aluno" required>
 
                 <%
@@ -94,9 +110,10 @@
                 %>
 
             </select>
-            <br>
+           </div>
 
-            <label>Curso*</label>
+             <div class="campo">
+            <label>Curso: </label>
             <select name="id_curso" required>
 
                 <%
@@ -138,9 +155,10 @@
                 %>
 
             </select>
-            <br>
+            </div>
 
-            <label>Professor*</label>
+            <div class="campo">
+            <label>Professor: </label>
             <select name="id_professor" required>
 
                 <%
@@ -182,26 +200,30 @@
                 %>
 
             </select>
-            <br>
+            </div>
 
             <!-- preenchendo os campos com os dados já cadastrados -->
 
+            <div class="campo">
             <label>Data da Falta*</label>
             <input type="date" name="data_falta"
                    value="<%=falta.getData_falta()%>" required>
-            <br>
+            </div>
 
+            <div class="campo">
             <label>Horário da Falta*</label>
             <input type="time" name="horario"
                    value="<%=falta.getHorario()%>" required>
-            <br>
+            </div>
 
+            <div class="campo">
             <label>Motivo da Falta</label>
             <input type="text" name="motivo_falta"
                    value="<%=falta.getMotivo_falta() == null ? "" : falta.getMotivo_falta()%>"
                    maxlength="200">
-            <br>
+            </div>
 
+            <div class="campo">
             <label>Falta Justificada?*</label>
             <select name="justificada" required>
 
@@ -214,16 +236,18 @@
                 </option>
 
             </select>
-            <br>
+            </div>
 
+            <div class="campo">
             <label>Observações</label>
             <textarea name="observacao" rows="5" cols="10"><%=falta.getObservacao() == null ? "" : falta.getObservacao()%></textarea>
-            <br>
+            </div>
+            
 
-            <p>
+            <div class="btns">
                 <input type="submit" value="Alterar">
                 <input type="reset" value="Limpar">
-            </p>
+            </div>
 
         </form>
 
