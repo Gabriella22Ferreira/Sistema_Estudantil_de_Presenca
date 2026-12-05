@@ -48,7 +48,7 @@
                     out.println("<br> <b>Data de Nascimento........:</b> " + lista_alunos.get(i).getData_nascimento_aluno());
                     out.println("<br> <b>Endereço........:</b> " + lista_alunos.get(i).getEndereco_aluno());
                     out.println("<br> <b>Matrícula........:</b> " + lista_alunos.get(i).getNum_matricula());
-                    out.println("<br> <b>Status........:</b> " + lista_alunos.get(i).isStatus());
+                    out.println("<br> <b>Status........:</b> " + (lista_alunos.get(i).isStatus() ? "Ativo" : "Inativo"));
 
                     nreg++; // acrescentando no ciclo do contador
 

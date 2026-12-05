@@ -67,7 +67,7 @@
             out.println("<br><b>Data de Nascimento:</b> " + aluno.getData_nascimento_aluno());
             out.println("<br><b>Endereço:</b> " +aluno.getEndereco_aluno());
             out.println("<br><b>Número da Matrícula:</b> " + aluno.getNum_matricula());
-            out.println("<br><b>Status:</b> " + aluno.isStatus());
+            out.println("<br><b>Status:</b> " + (aluno.isStatus() ? "Ativo" : "Inativo"));
 
         %>    
     </body>
