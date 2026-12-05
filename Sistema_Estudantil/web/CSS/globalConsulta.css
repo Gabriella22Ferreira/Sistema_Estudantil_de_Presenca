@@ -12,6 +12,13 @@
     flex-wrap: wrap;
 }
 
+.text{
+    
+    font-family: "Montserrat", sans-serif;
+     font-weight: 600;
+     font-size: 1.2rem;
+    
+}
 
 .resultado_professor{
     display: flex;
@@ -22,7 +29,7 @@
     gap:0.8rem;
     margin-bottom: 3rem;
 }
-p{
+.resultado_professor p{
     font-weight: 500;
     font-size: 1.3rem;
     color: black;   
@@ -32,3 +39,42 @@ strong {
     color: #1f456e;
     text-transform: uppercase;
 }
+
+
+
+/*TABLE*/
+
+.table-container {
+    display: flex;
+    width: 80%;
+    border: 1px solid #1f456e;
+    overflow-x: auto; /* cria barra de rolagem horizontal só quando necessário */
+    
+}
+
+table{
+    text-align: justify;
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 0.8rem;
+    font-family: "Montserrat", sans-serif;
+    padding: 0.2rem 0.6rem;
+    
+}
+
+th, td {
+  white-space: nowrap; /* evita que cada palavra quebre em várias linhas */
+  padding: 12px 18px;
+  border-right: 1px solid #1f456e;
+  border-bottom: 1px solid #1f456e;
+}
+
+
+th{
+    width: 12%;
+    height: 10%;
+    
+    
+}
+
+
