@@ -14,11 +14,25 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Escola</title>
+        
+        <link href="../../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalConsulta.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_circle_left" />
+
+         <title>Consultas de Curso por Tabela</title>
+         
     </head>
     <body>
-        <h2>Cursos Cadastrados - simplificado</h2>
-        <table>
+        
+        <a href="javascript:history.back()" class="btnVoltar"><span class="material-symbols-outlined"> arrow_circle_left </span></a>
+
+          <div class="title">
+            <h2>Curso Cadastrados - Simplificado</h2>
+            
             <%
                 request.setCharacterEncoding("UTF-8"); //Encoding "UTF-8"            
 
@@ -29,9 +43,11 @@
                 List<Cursos> lista_cursos = new ArrayList<>();
                 // utilizando o metodo de consulta e armazenando em 1 variavel ;
                 lista_cursos = cursoDAO.consultarGeral();
-                out.println("<br> <b>Lista Simplificada em tabela</b> ");
+                out.println("<br> <p>Lista Simplificada em tabela</p></div> ");
             %>  
 
+            <div class="table-container">
+                <table>
             <!--            INICIO tabela-->
             <tr>
                 <th>Id.</th>
@@ -56,6 +72,7 @@
                 <td><%=lista_cursos.get(i).getCarga_horaria()%></td>
                 <td><%=lista_cursos.get(i).getData_inicio()%></td>
                 <td><%=lista_cursos.get(i).getData_termino()%></td>
+                <td><%=lista_cursos.get(i).getNivel_curso()%></td>
                 <td><%=lista_cursos.get(i).getDescricao()%></td>
                 <td><%=lista_cursos.get(i).getStatus()%></td>
                 <td><%=lista_cursos.get(i).getValor_mensalidade()%></td>
@@ -64,9 +81,12 @@
             <%
                     nreg++;// acrescentando no ciclo do contador
                 }
-                out.println("<br><br> <b>Total de Cursos</b>: " + nreg);
+                
             %>
         </table>
+            </div>
+        
+        <% out.println("<br><p class=text> Total de Cursos: " + nreg  + "</p>"); %>
         <!--  FIM tabela-->
     </body>
 </html>

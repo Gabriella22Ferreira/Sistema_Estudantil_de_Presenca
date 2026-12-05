@@ -14,10 +14,28 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Escola</title>
+        
+        <link href="../../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalConsulta.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_circle_left" />
+
+         <title>Consultas de Faltas por Tabela</title>
+        
     </head>
     <body>
-        <h2>Faltas Cadastradas - simplificado</h2>
+        
+        <a href="javascript:history.back()" class="btnVoltar"><span class="material-symbols-outlined"> arrow_circle_left </span></a>
+
+          <div class="title">
+             <h2>Faltas Cadastradas - simplificado</h2>
+          </div>
+        
+       
+        <div class="table-container">
         <table>
             <%
                 request.setCharacterEncoding("UTF-8");
@@ -96,11 +114,12 @@
                             + e.getMessage() + "</td></tr>");
                 }
 
-                out.println("<br><br> <b>Total de Faltas</b>: " + nreg);
+                
             %>
 
         </table>
+        </div>
         <!-- FIM tabela -->
-
+        <% out.println("<br><p class=text>Total de Faltas: " + nreg + "</p>"); %>
     </body>
 </html>

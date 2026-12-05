@@ -92,7 +92,7 @@
             %>
         </table>
         </div>
-        <% out.println("<br> <p class=text>Total de Cursos:  " + nreg + "</p>"); %>
+        <% out.println("<br> <p class=text>Total de Professores:  " + nreg + "</p>"); %>
         <!--  FIM tabela-->
         
     </body>

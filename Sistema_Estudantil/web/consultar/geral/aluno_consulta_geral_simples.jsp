@@ -96,7 +96,7 @@
         </div>
         <%
             out.println(
-                    "<br> <p class=text>Total de Alunos</p>: " + nreg + "</p>");
+                    "<br> <p class=text>Total de Alunos:  " + nreg + "</p>");
         %>
     </body>
 </html>
