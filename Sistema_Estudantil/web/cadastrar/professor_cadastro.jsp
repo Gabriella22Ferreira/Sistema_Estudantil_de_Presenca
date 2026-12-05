@@ -12,9 +12,9 @@
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         
-        <link href="../../CSS/global.css" rel="stylesheet" type="text/css"/>
-        <link href="../../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
-        <link href="../../CSS/globalConsulta.css" rel="stylesheet" type="text/css"/>
+        <link href="../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
+        <link href="../CSS/globalConsulta.css" rel="stylesheet" type="text/css"/>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -63,16 +63,16 @@
 
             if (profDAO.cadastrar(prof)) {
 
-                out.println("<br><b>Professor cadastrado com sucesso!</b>");
+                out.println("<p>Professor cadastrado com sucesso!</p></div>");
 
             } else {
 
-                out.println("<br><b>Professor não cadastrado!</b>");
+                out.println("<p>Professor não cadastrado!</p></div>");
 
             }
 
             // Exibindo os dados do professor
-           out.println("<div class=\"resultado_professor\">"
+           out.println("<div class=\"resultado\">"
                         + "<p><strong>Identificador:</strong> " + prof.getId() + "</p>"
                         + "<p><strong>Nome Completo:</strong> " + prof.getNome() + "</p>"
                         + "<p><strong>CPF:</strong> " + prof.getCpf() + "</p>"

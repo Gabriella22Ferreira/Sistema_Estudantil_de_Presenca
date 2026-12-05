@@ -29,7 +29,7 @@
         
         <div class="title">
         
-        <h2>Formulário de Alteração curso</h2>
+        <h2>Formulário de Alteração do Curso</h2>
         <%
             request.setCharacterEncoding("UTF-8"); //Encoding "UTF-8"
 
@@ -57,27 +57,27 @@
              </div>
                 
                 <div class="campo">
-                <label>Nome do Curso: *</label>
+                <label>Nome do Curso: </label>
                 <input type="text" name="nome"  maxlength="100" value="<%=curso.getNome()%>">
             </div>
 
             <div class="campo">
-                <label>Carga horária tota: *</label>
+                <label>Carga horária tota: </label>
                 <input type="number" name="carga_horaria"  value="<%=curso.getCarga_horaria()%>">
            </div>
             
             <div class="campo">
-                <label>Data de início das aulas: *</label>
+                <label>Data de início das aulas: </label>
                 <input type="date" name="data_inicio" value="<%=curso.getData_inicio()%>">
             </div>
             
             <div class="campo">
-                <label>Data de término das aulas: *</label>
+                <label>Data de término das aulas: </label>
                 <input type="date" name="data_termino" value="<%=curso.getData_termino()%>" >
             </div>
             
             <div class="campo">
-                <label>Nível de formação: *</label>
+                <label>Nível de formação: </label>
                 <select name="nivel_curso">
                     <option value="<%=curso.getNivel_curso()%>"><%=curso.getNivel_curso()%> - Atual</option>
                     <option value="Profissionalizante">Profissionalizante</option>
@@ -91,7 +91,7 @@
             </div>
 
             <div class="campo">
-                <label>Status: *</label>
+                <label>Status: </label>
                 <select name="status">
                     <option value="<%=curso.getStatus()%>"><%=curso.getStatus()%> - Atual</option>
                     <option value="ativo">Ativo</option>
@@ -100,12 +100,12 @@
             </div>
             
             <div class="campo">
-                <label>Valor Mensalidade: *</label>
+                <label>Valor Mensalidade: </label>
                 <input type="number" placeholder="(R$) 00,00" name="valor_mensalidade" value="<%=curso.getValor_mensalidade()%>"> 
             </div>
             
             <div class="campo">
-                <label>Área de conhecimento: *</label>
+                <label>Área de conhecimento: </label>
                 <select name="area_conhecimento">
                     <option value="<%=curso.getArea_conhecimento()%>"><%=curso.getArea_conhecimento()%> - Atual</option>
                     <option value="Costura">Costura</option>
