@@ -8,8 +8,11 @@
 .title{
     margin-top: 5rem;
 }
-.container{
-    flex-wrap: wrap;
+.container_cons{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
 }
 
 .text{

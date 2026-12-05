@@ -14,7 +14,7 @@
 <html>
     <head>
         
-       <link href="../../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/global.css" rel="stylesheet" type="text/css"/>
         <link href="../../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
         <link href="../../CSS/globalConsulta.css" rel="stylesheet" type="text/css"/>
         <link rel="preconnect" href="https://fonts.googleapis.com">
