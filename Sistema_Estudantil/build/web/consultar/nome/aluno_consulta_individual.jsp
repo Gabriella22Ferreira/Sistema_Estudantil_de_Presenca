@@ -59,7 +59,7 @@
                + "<p><strong>Data de Nascimento:</strong> " + aluno.getData_nascimento_aluno() + "</p>"
                + "<p><strong>Endereço:</strong> " + aluno.getEndereco_aluno() + "</p>"
                + "<p><strong>Número da Matrícula:</strong> " + aluno.getNum_matricula() + "</p>"
-               + "<p><strong>Status:</strong> " + aluno.isStatus() + "</p>"
+               + "<p><strong>Status:</strong> " + (aluno.isStatus() ? "Ativo" : "Inativo") + "</p>"
                + "</div>");
                
 

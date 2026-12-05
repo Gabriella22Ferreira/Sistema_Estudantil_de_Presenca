@@ -11,9 +11,24 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        
+        <link href="../../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalConsulta.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_circle_left" />
+
+        
         <title>Cadastro Professor</title>
     </head>
     <body>
+        
+          <a href="javascript:history.back()" class="btnVoltar"><span class="material-symbols-outlined"> arrow_circle_left </span></a>
+
+        
+        <div class="title">
          <h2>Cadastro Professor</h2>
 
         <%
@@ -57,17 +72,19 @@
             }
 
             // Exibindo os dados do professor
-            out.println("<br><b>Identificador:</b> " +prof.getId());
-            out.println("<br><b>Nome Completo:</b> " + prof.getNome());
-            out.println("<br><b>CPF:</b> " + prof.getCpf());
-            out.println("<br><b>E-mail Institucional:</b> " + prof.getEmail_Institucional());
-            out.println("<br><b>Telefone:</b> " + prof.getTelefone());
-            out.println("<br><b>Sexo:</b> " + prof.getSexo());
-            out.println("<br><b>Data de Cadastro:</b> " + prof.getData_Cadastro());
-            out.println("<br><b>Data de Nascimento:</b> " + prof.getData_Nascimento());
-            out.println("<br><b>Endereço:</b> " +prof.getEndereco());
-            out.println("<br><b>Especialidade:</b> " + prof.getEspecialidade());
-            out.println("<br><b>Formação:</b> " + prof.getFormacao());
+           out.println("<div class=\"resultado_professor\">"
+                        + "<p><strong>Identificador:</strong> " + prof.getId() + "</p>"
+                        + "<p><strong>Nome Completo:</strong> " + prof.getNome() + "</p>"
+                        + "<p><strong>CPF:</strong> " + prof.getCpf() + "</p>"
+                        + "<p><strong>E-mail Institucional:</strong> " + prof.getEmail_Institucional() + "</p>"
+                        + "<p><strong>Telefone:</strong> " + prof.getTelefone() + "</p>"
+                        + "<p><strong>Sexo:</strong> " + prof.getSexo() + "</p>"
+                        + "<p><strong>Data de Cadastro:</strong> " + prof.getData_Cadastro() + "</p>"
+                        + "<p><strong>Data de Nascimento:</strong> " + prof.getData_Nascimento() + "</p>"
+                        + "<p><strong>Endereço:</strong> " + prof.getEndereco() + "</p>"
+                        + "<p><strong>Especialidade:</strong> " + prof.getEspecialidade() + "</p>"
+                        + "<p><strong>Formação:</strong> " + prof.getFormacao() + "</p>"
+                        + "</div>");
 
         %>    
     </body>

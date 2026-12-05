@@ -24,7 +24,7 @@
     
 }
 
-.resultado_professor{
+.resultado{
     display: flex;
     flex-direction: column;
     width: 100%;

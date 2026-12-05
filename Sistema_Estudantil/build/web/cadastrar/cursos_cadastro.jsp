@@ -11,11 +11,27 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Escola</title>
+        
+        <link href="../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
+        <link href="../CSS/globalConsulta.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_circle_left" />
+
+        
+        <title>Cadastro Curso</title>
     </head>
     <body>
 
-        <h2>Alterar Cursos</h2>
+        <a href="javascript:history.back()" class="btnVoltar"><span class="material-symbols-outlined"> arrow_circle_left </span></a>
+
+        
+        <div class="title">
+         <h2>Cadastro Curso</h2>
+       
+
 
         <%
             request.setCharacterEncoding("UTF-8");
@@ -48,25 +64,27 @@
 
             if (cursoDAO.cadastrar(curso)) {
 
-                out.println("<br><b>Curso criado com sucesso!</b>");
+                out.println("<p>Curso criado com sucesso!</p></div>");
 
             } else {
 
-                out.println("<br><b>Curso NÃO criado!</b>");
+                out.println("<p>Curso NÃO criado!</p></div>");
 
             }
 
             // Exibindo os dados do curso
-            out.println("<br><b>Identificador:</b> " + curso.getId());
-            out.println("<br><b>Nome:</b> " + curso.getNome());
-            out.println("<br><b>Carga horária:</b> " + curso.getCarga_horaria());
-            out.println("<br><b>Início:</b> " + curso.getData_inicio());
-            out.println("<br><b>Término:</b> " + curso.getData_termino());
-            out.println("<br><b>Nível:</b> " + curso.getNivel_curso());
-            out.println("<br><b>Descrição:</b> " + curso.getDescricao());
-            out.println("<br><b>Status:</b> " + curso.getStatus());
-            out.println("<br><b>Mensalidade:</b> " + curso.getValor_mensalidade());
-            out.println("<br><b>Área de conhecimento:</b> " + curso.getArea_conhecimento());
+             out.println("<div class=\"resultado\">"
+                + "<p><strong>Id:</strong> " + curso.getId() + "</p>"
+                + "<p><strong>Nome do Curso:</strong> " + curso.getNome() + "</p>"
+                + "<p><strong>Carga Horária:</strong> " + curso.getCarga_horaria() + "</p>"
+                + "<p><strong>Data de Início:</strong> " + curso.getData_inicio() + "</p>"
+                + "<p><strong>Data de Término:</strong> " + curso.getData_termino() + "</p>"
+                + "<p><strong>Nível de Formação:</strong> " + curso.getNivel_curso() + "</p>"
+                + "<p><strong>Descrição:</strong> " + curso.getDescricao() + "</p>"
+                + "<p><strong>Status:</strong> " + curso.getStatus() + "</p>"
+                + "<p><strong>Valor da Mensalidade R$:</strong> " + curso.getValor_mensalidade() + "</p>"
+                + "<p><strong>Área de Conhecimento:</strong> " + curso.getArea_conhecimento() + "</p>"
+                + "</div>");
 
         %>
 

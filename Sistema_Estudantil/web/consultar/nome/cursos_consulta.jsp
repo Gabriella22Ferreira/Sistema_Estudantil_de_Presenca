@@ -28,7 +28,7 @@
 
         
         <div class="title">
-            <h2>Resultado da Consulta Aluno</h2>
+            <h2>Resultado da Consulta Curso</h2>
         <%
             request.setCharacterEncoding("UTF-8"); //Encoding "UTF-8"
 
@@ -47,7 +47,7 @@
                 out.println("<p>Curso Localizado!</p></div> ");
                 // Saída , caso tenha resultado
      
-                out.println("<div class=\"resultado_curso\">"
+                out.println("<div class=\"resultado\">"
                 + "<p><strong>Id:</strong> " + curso.getId() + "</p>"
                 + "<p><strong>Nome do Curso:</strong> " + curso.getNome() + "</p>"
                 + "<p><strong>Carga Horária:</strong> " + curso.getCarga_horaria() + "</p>"

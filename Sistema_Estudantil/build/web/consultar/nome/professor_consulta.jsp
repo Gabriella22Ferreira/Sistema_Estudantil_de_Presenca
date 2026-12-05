@@ -51,7 +51,7 @@
                 // Saída , caso tenha resultado
                 ;
                 
-                    out.println("<div class=\"resultado_professor\">"
+                    out.println("<div class=\"resultado\">"
                         + "<p><strong>Identificador:</strong> " + prof.getId() + "</p>"
                         + "<p><strong>Nome Completo:</strong> " + prof.getNome() + "</p>"
                         + "<p><strong>CPF:</strong> " + prof.getCpf() + "</p>"
