@@ -15,10 +15,23 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Escola</title>
+        
+        <link href="../../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalConsulta.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_circle_left" />
+
+        
+        <title>Consulta Faltas</title>
     </head>
     <body>
 
+        <a href="javascript:history.back()" class="btnVoltar"><span class="material-symbols-outlined"> arrow_circle_left </span></a>
+
+        <div class="title">
         <h2>Faltas Cadastradas</h2>
 
         <%
@@ -53,61 +66,39 @@
                  PreparedStatement ps = con.prepareStatement(sql);
                  ResultSet rs = ps.executeQuery()) {
 
-                out.println("<br><b>Lista Geral de Faltas (Registros)</b>");
+                 out.println("<p>Lista Simples Geral (Registros)</p></div> ");
+
 
                 // percorrendo os registros que existem
                 while (rs.next()) {
 
-                    out.println("<br><br><b>#</b> " + (nreg + 1));
+                    out.println("<br><p># " + (nreg + 1) + "</p>");
 
-                    out.println("<br><b>Identificador da Falta:</b> "
-                            + rs.getInt("id_falta"));
-
-                    out.println("<br><b>ID do Aluno:</b> "
-                            + rs.getInt("id_aluno"));
-
-                    out.println("<br><b>Nome do Aluno:</b> "
-                            + rs.getString("nome_aluno"));
-
-                    out.println("<br><b>ID do Curso:</b> "
-                            + rs.getInt("id_curso"));
-
-                    out.println("<br><b>Nome do Curso:</b> "
-                            + rs.getString("nome_curso"));
-
-                    out.println("<br><b>ID do Professor:</b> "
-                            + rs.getInt("id_professor"));
-
-                    out.println("<br><b>Nome do Professor:</b> "
-                            + rs.getString("nome_professor"));
-
-                    out.println("<br><b>Data da Falta:</b> "
-                            + rs.getDate("data_falta"));
-
-                    out.println("<br><b>Horário:</b> "
-                            + rs.getTime("horario"));
-
-                    out.println("<br><b>Motivo:</b> "
-                            + rs.getString("motivo_falta"));
-
-                    out.println("<br><b>Justificada:</b> "
-                            + (rs.getBoolean("justificada") ? "Sim" : "Não"));
-
-                    out.println("<br><b>Observações:</b> "
-                            + rs.getString("observacao"));
-
-                    out.println("<br><b>Data do Registro:</b> "
-                            + rs.getTimestamp("data_registro"));
+                    out.println("<div class=\"resultado\">"
+                    + "<p><strong>Identificador da Falta:</strong> " + rs.getInt("id_falta") + "</p>"
+                    + "<p><strong>ID do Aluno:</strong> " + rs.getInt("id_aluno") + "</p>"
+                    + "<p><strong>Nome do Aluno:</strong> " + rs.getString("nome_aluno") + "</p>"
+                    + "<p><strong>ID do Curso:</strong> " + rs.getInt("id_curso") + "</p>"
+                    + "<p><strong>Nome do Curso:</strong> " + rs.getString("nome_curso") + "</p>"
+                    + "<p><strong>ID do Professor:</strong> " + rs.getInt("id_professor") + "</p>"
+                    + "<p><strong>Nome do Professor:</strong> " + rs.getString("nome_professor") + "</p>"
+                    + "<p><strong>Data da Falta:</strong> " + rs.getDate("data_falta") + "</p>"
+                    + "<p><strong>Horário:</strong> " + rs.getTime("horario") + "</p>"
+                    + "<p><strong>Motivo:</strong> " + rs.getString("motivo_falta") + "</p>"
+                    + "<p><strong>Justificada:</strong> " + (rs.getBoolean("justificada") ? "Sim" : "Não") + "</p>"
+                    + "<p><strong>Observações:</strong> " + rs.getString("observacao") + "</p>"
+                    + "<p><strong>Data do Registro:</strong> " + rs.getTimestamp("data_registro") + "</p>"
+                    + "</div>");
 
                     nreg++;
                 }
 
                 // Total de registros
-                out.println("<br><br><b>Total de Faltas:</b> " + nreg);
+                 out.println("<br><p class=text> Total de Faltas: " + nreg  + "</p><br><br>");
 
             } catch (Exception e) {
 
-                out.println("<br><b>Erro ao consultar as faltas:</b> "
+                out.println("<br><p>Erro ao consultar as faltas: </p> "
                         + e.getMessage());
 
             }
