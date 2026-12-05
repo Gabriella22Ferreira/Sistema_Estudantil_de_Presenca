@@ -14,9 +14,22 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Escola</title>
+        
+        
+        <link href="../../CSS/global.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalForm.css" rel="stylesheet" type="text/css"/>
+        <link href="../../CSS/globalConsulta.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_circle_left" />
+
+        <title>Aluno Consulta</title>
     </head>
     <body>
+        <a href="javascript:history.back()" class="btnVoltar"><span class="material-symbols-outlined"> arrow_circle_left </span></a>
+
+        <div class="title">
         <h2>Alunos Cadastrados</h2>
         <%
             request.setCharacterEncoding("UTF-8"); //Encoding "UTF-8"            
@@ -27,35 +40,36 @@
             // Instancia de um array list                 
             List<Aluno> lista_alunos = alunoDAO.consultarGeral();
 
-            out.println("<br> <b>Lista Simples Geral (Registros)</b> ");
-
-            //inicio da lista
-            if (lista_alunos == null) {
-                out.println("Nenhum aluno encontrado!");
-            } else {
+            out.println("<p>Lista Simples Geral (Registros)</p></div> ");
+            
                 int nreg = 0; // inicialização da variavel  de contagem 
-                for (int i = 0; i <= lista_alunos.size() - 1; i++) { // for que percorre por tds os cursos
+                for (int i = 0; i <= lista_alunos.size() - 1; i++) { // for que percorre por tds os alunos
 
                     //saida
-                    out.println("<br><br> <b>#</b> " + (i + 1));
-                    out.println("<br> <b>Identificador.....:</b> " + lista_alunos.get(i).getId_aluno());
-                    out.println("<br> <b>Nome do Aluno...:</b> " + lista_alunos.get(i).getNome_aluno());
-                    out.println("<br> <b>CPF..:</b> " + lista_alunos.get(i).getCpf_aluno());
-                    out.println("<br> <b>E-mail........:</b> " + lista_alunos.get(i).getEmail_aluno());
-                    out.println("<br> <b>Telefone........:</b> " + lista_alunos.get(i).getTelefone_aluno());
-                    out.println("<br> <b>Sexo........:</b> " + lista_alunos.get(i).getSexo_aluno());
-                    out.println("<br> <b>Data do Cadastro........:</b> " + lista_alunos.get(i).getData_cadastro_aluno());
-                    out.println("<br> <b>Data de Nascimento........:</b> " + lista_alunos.get(i).getData_nascimento_aluno());
-                    out.println("<br> <b>Endereço........:</b> " + lista_alunos.get(i).getEndereco_aluno());
-                    out.println("<br> <b>Matrícula........:</b> " + lista_alunos.get(i).getNum_matricula());
-                    out.println("<br> <b>Status........:</b> " + (lista_alunos.get(i).isStatus() ? "Ativo" : "Inativo"));
+                   out.println("<br> <p># " + (i+1) + "</p>");
+                   out.println("<div class=\"resultado\">"
+                    + "<p><strong>Identificador:</strong> " + lista_alunos.get(i).getId_aluno() + "</p>"
+                    + "<p><strong>Nome do Aluno:</strong> " + lista_alunos.get(i).getNome_aluno() + "</p>"
+                    + "<p><strong>CPF:</strong> " + lista_alunos.get(i).getCpf_aluno() + "</p>"
+                    + "<p><strong>E-mail:</strong> " + lista_alunos.get(i).getEmail_aluno() + "</p>"
+                    + "<p><strong>Telefone:</strong> " + lista_alunos.get(i).getTelefone_aluno() + "</p>"
+                    + "<p><strong>Sexo:</strong> " + lista_alunos.get(i).getSexo_aluno() + "</p>"
+                    + "<p><strong>Data do Cadastro:</strong> " + lista_alunos.get(i).getData_cadastro_aluno() + "</p>"
+                    + "<p><strong>Data de Nascimento:</strong> " + lista_alunos.get(i).getData_nascimento_aluno() + "</p>"
+                    + "<p><strong>Endereço:</strong> " + lista_alunos.get(i).getEndereco_aluno() + "</p>"
+                    + "<p><strong>Matrícula:</strong> " + lista_alunos.get(i).getNum_matricula() + "</p>"
+                    + "<p><strong>Status:</strong> " + (lista_alunos.get(i).isStatus() ? "Ativo" : "Inativo") + "</p>"
+                    + "</div>");
 
                     nreg++; // acrescentando no ciclo do contador
 
                     
                 }
-                out.println("<br><br> <b>Total de Alunos</b>: " + nreg);
-            }
+               
+                    out.println("<br><p class=text> Total de Alunos: " + nreg  + "</p><br><br>");
+
+            
+            
             //fim da lista  
         %>
     </body>

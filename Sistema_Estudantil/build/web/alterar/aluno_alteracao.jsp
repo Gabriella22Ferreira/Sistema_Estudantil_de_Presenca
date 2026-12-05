@@ -68,10 +68,10 @@
 
             if (alunoDAO.alterarAluno(aluno)) {
 
-                out.println("<p>Dados do Aluno alterados com sucesso!</p></div>");   
+                out.println("<p>Dados do Aluno alterado com sucesso!</p></div>");   
 
             } else {
-                out.println("<p>Dados do Aluno NÃO alterados!</p></div>");
+                out.println("<p>Dados do Aluno NÃO alterado!</p></div>");
             }
             
                 // Exibindo os dados do aluno
