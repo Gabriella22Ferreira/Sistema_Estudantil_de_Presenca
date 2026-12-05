@@ -48,7 +48,7 @@
                 
                 // Saída , caso tenha resultado
                 
-                out.println("<div class=\"resultado_aluno\">"
+                out.println("<div class=\"resultado\">"
                + "<p><strong>Id:</strong> " + aluno.getId_aluno() + "</p>"
                + "<p><strong>Nome:</strong> " + aluno.getNome_aluno() + "</p>"
                + "<p><strong>CPF:</strong> " + aluno.getCpf_aluno() + "</p>"
